@@ -41,7 +41,7 @@ footer{text-align:center;padding:30px;border-top:1px solid #333942;color:#8a919c
   pointer-events:none;
 }
 /* Rapikan jarak beranda */
-.hero{padding:40px 6% 20px}
+.hero{padding:20px 6% 20px}
 main{padding-top:0}
 #video h2{margin:10px 0 12px}
 #lokasi h2{margin:20px 0 12px}
