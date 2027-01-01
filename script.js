@@ -1,10 +1,19 @@
-document.getElementById("daftar").innerHTML = PRODUK.map(([nama, harga, foto]) => {
-  const rp = "Rp" + harga.toLocaleString("id-ID");
+const KATEGORI = ["jaket", "kaos", "hoodie", "celana", "topi", "tas", "semua"];
+
+function kartu([nama, harga, foto]) {
   return `<article>
     <div class="gambar" ${foto ? `style="background-image:url('${foto}')"` : ""}>${foto ? "" : nama[0]}</div>
-    <h3>${nama}</h3><p>${rp}</p>
-    <a class="tombol" href="#produk" data-beli="${nama}">+ Keranjang</a>
+    <h3>${nama}</h3><p>Rp${harga.toLocaleString("id-ID")}</p>
+    <a class="tombol" href="#keranjang" data-beli="${nama}">+ Keranjang</a>
   </article>`;
+}
+
+document.getElementById("daftar").innerHTML = KATEGORI.map(k => {
+  const isi = PRODUK.filter(p => k === "semua" || p[3] === k);
+  return `<details class="kategori" name="kategori">
+    <summary>${k}</summary>
+    <div class="grid">${isi.map(kartu).join("")}</div>
+  </details>`;
 }).join("");
 
 const keranjang = {};
