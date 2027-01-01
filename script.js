@@ -10,10 +10,11 @@ const UKURAN_BAJU = ["S", "M", "L", "XL", "XXL"];
 
 const rupiah = n => "Rp" + n.toLocaleString("id-ID");
 
-function kartu([nama, harga, foto, kategori]) {
+function kartu([nama, harga, foto, kategori, belakang]) {
   const pilihan = (UKURAN[kategori] || UKURAN_BAJU).map(u => `<option>${u}</option>`).join("");
+  const sisi = (f, teks) => `<div class="gambar" ${f ? `style="background-image:url('${f}')"` : ""}>${f ? "" : teks}</div>`;
   return `<article>
-    <div class="gambar" ${foto ? `style="background-image:url('${foto}')"` : ""}>${foto ? "" : nama[0]}</div>
+    <div class="geser">${sisi(foto, "Depan")}${belakang ? sisi(belakang, "Belakang") : ""}</div>
     <h3>${nama}</h3><p>${rupiah(harga)}</p>
     <select aria-label="Ukuran">${pilihan}</select>
     <a class="tombol" href="#keranjang" data-beli="${nama}">+ Keranjang</a>
