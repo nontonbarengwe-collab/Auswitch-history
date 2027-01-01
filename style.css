@@ -27,3 +27,10 @@ footer{text-align:center;padding:30px;border-top:1px solid #333942;color:#8a919c
 .menu{text-align:center;margin:20px 0}
 .menu summary{cursor:pointer;list-style:none;margin-bottom:20px}
 .menu summary::-webkit-details-marker{display:none}
+.kategori{border-bottom:1px solid #333942}
+.kategori summary{display:flex;justify-content:space-between;padding:20px 4px;cursor:pointer;list-style:none;font:18px "Courier New",monospace}
+.kategori summary::-webkit-details-marker{display:none}
+.kategori summary::after{content:"+"}
+.kategori[open] summary{font-weight:bold}
+.kategori[open] summary::after{content:"−"}
+.kategori .grid{padding-bottom:20px}
