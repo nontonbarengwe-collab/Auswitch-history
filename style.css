@@ -45,3 +45,4 @@ footer{text-align:center;padding:30px;border-top:1px solid #333942;color:#8a919c
 main{padding-top:0}
 #video h2{margin:10px 0 12px}
 #lokasi h2{margin:20px 0 12px}
+article select{display:block;width:100%;margin-bottom:10px;padding:8px;background:#0d0f12;color:#e9ecf1;border:1px solid #343a44;border-radius:6px}
