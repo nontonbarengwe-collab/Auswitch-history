@@ -1,4 +1,4 @@
-const NOMOR_WA = "‪082156737649"; // ganti nomor Anda
+cost NOMOR_WA = "6282156737649"; // ganti nomor Anda
 
 // [nama, harga, foto]
 const PRODUK = [
