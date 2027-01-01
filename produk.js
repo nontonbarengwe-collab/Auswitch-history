@@ -2,7 +2,7 @@ const NOMOR_WA = "6282156737649";
 
 // [nama, harga, foto, kategori]
 const PRODUK = [
-  ["Kaos Oversize", 149000, "", "kaos"],
+  ["Baju Hitam", 150000, "baju1.jpg", "kaos", "baju1-belakang.jpg"],,
   ["Hoodie Metal", 299000, "", "hoodie"],
   ["Jaket Bomber", 359000, "", "jaket"],
   ["Cargo Pants", 269000, "", "celana"],
