@@ -45,17 +45,8 @@ footer{text-align:center;padding:30px;border-top:1px solid #333942;color:#8a919c
 main{padding-top:0}
 #video h2{margin:10px 0 12px}
 #lokasi h2{margin:20px 0 12px}
-article select{display:block;width:100%;margin-bottom:10px;padding:8px;background:#0d0f12;color:#e9ecf1;border:1px solid #343a44;border-radius:6px}
-/* Perbaikan kotak gambar */
-.gambar,.geser .gambar{
-  aspect-ratio:auto;
-  height:200px;
-  background-color:#d9dce2;
-  background-size:contain;
-  background-repeat:no-repeat;
-  background-position:center;
-  color:#222;
-}
-.gambar,.geser .gambar{aspect-ratio:auto;height:200px;background-color:#8a8f99;background-size:contain;background-repeat:no-repeat;background-position:center}
-.geser{height:200px}
+article select{display:block;width:100%;margin-bottom:10px;padding:8px;background:#0d0f12;color:#e9ecf1;border:1px solid #343a44;border-radius:
+/* FOTO PRODUK */
 article{align-self:start}
+.geser{display:flex;height:200px;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;border-radius:8px}
+.geser .gambar{flex:0 0 100%;height:200px;aspect-ratio:auto;border-radius:0;scroll-snap-align:start;background-color:#fff;background-size:contain;background-repeat:no-repeat;background-position:center;color:#222}
