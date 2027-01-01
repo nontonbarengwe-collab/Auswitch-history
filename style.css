@@ -1,0 +1,26 @@
+:root{--hitam:#07080a;--teks:#e9ecf1;--krom:linear-gradient(110deg,#6d737d,#fff 25%,#8a919c 45%,#e4e8ee 65%,#5d636d)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--hitam);color:var(--teks);font-family:Manrope,sans-serif}
+h1,h2,.logo{font-family:Syne,sans-serif;text-transform:uppercase}
+a{color:inherit;text-decoration:none}
+header{position:sticky;top:0;z-index:2;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center;padding:14px 5%;background:#07080aee;border-bottom:1px solid #333942}
+nav{display:flex;gap:10px}
+.logo,h1,h2{background:var(--krom);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:kilau 6s linear infinite alternate}
+.logo{font-size:22px;font-weight:800}
+@keyframes kilau{to{background-position:100% 0}}
+.tombol{display:inline-block;background:var(--krom);color:#07080a;font-weight:700;padding:10px 22px;border-radius:6px}
+.hero{padding:90px 6%;text-align:center;background:radial-gradient(circle at top,#3a404b,var(--hitam) 70%)}
+h1{font-size:clamp(34px,9vw,88px);line-height:1.1;margin:0}
+main{padding:20px 5% 50px;max-width:1150px;margin:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(145px,1fr));gap:16px}
+article{background:linear-gradient(160deg,#1d2027,#0d0f12);border:1px solid #343a44;border-radius:14px;padding:10px 10px 16px;transition:.3s}
+article:hover{transform:translateY(-6px);box-shadow:0 8px 30px #aab4c433}
+.gambar{aspect-ratio:3/4;border-radius:8px;background:linear-gradient(135deg,#222,#565d69,#17191d) center/cover;display:grid;place-items:center;font:800 42px Syne,sans-serif}
+h3{margin:12px 0 2px;font-size:16px}
+article p{margin:0 0 12px;color:#aeb6c4}
+video,iframe{display:block;width:100%;max-width:800px;margin:0 auto;aspect-ratio:16/9;border:1px solid #343a44;border-radius:14px;background:#000}
+section[id]{scroll-margin-top:70px}
+.tengah{text-align:center}
+footer{text-align:center;padding:30px;border-top:1px solid #333942;color:#8a919c}
+@media(prefers-reduced-motion:reduce){.logo,h1,h2{animation:none}}
