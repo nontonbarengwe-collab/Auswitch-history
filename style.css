@@ -24,3 +24,6 @@ section[id]{scroll-margin-top:70px}
 .tengah{text-align:center}
 footer{text-align:center;padding:30px;border-top:1px solid #333942;color:#8a919c}
 @media(prefers-reduced-motion:reduce){.logo,h1,h2{animation:none}}
+.menu{text-align:center;margin:20px 0}
+.menu summary{cursor:pointer;list-style:none;margin-bottom:20px}
+.menu summary::-webkit-details-marker{display:none}
