@@ -8,5 +8,6 @@ const PRODUK = [
   ["Jaket Bomber", 359000, "", "jackets"],
   ["Cargo Pants", 269000, "", "pants"],
   ["Topi Baseball", 99000, "", "hats"],
-  ["Sling Bag", 189000, "", "bags"]
+  ["Sling Bag", 189000, "", "bags"],
+  ["Ring", 50000, "", "accessories"]
 ];
