@@ -4,7 +4,8 @@ const KATEGORI = ["jackets", "sweatshirts", "t-shirts", "pants", "hats", "bags",
 const UKURAN = {
   pats: ["28", "30", "32", "34"],
   hats: ["All Size"],
-  bags: ["All Size"]
+  bags: ["All Size"],
+  accessories: ["All Size"]
 };
 const UKURAN_BAJU = ["S", "M", "L", "XL", "XXL"];
 
@@ -22,7 +23,7 @@ function kartu([nama, harga, foto, kategori, belakang]) {
 }
 
 document.getElementById("daftar").innerHTML = KATEGORI.map(k => {
-  const isi = PRODUK.filter(p => k === "semua" || p[3] === k);
+  const isi = PRODUK.filter(p => k === "all" || p[3] === k);
   return `<details class="kategori" name="kategori">
     <summary>${k}</summary>
     <div class="grid">${isi.map(kartu).join("")}</div>
