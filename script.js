@@ -1,4 +1,4 @@
-const KATEGORI = ["jackets", "t-shirt", "sweatshirts", "pants", "hats", "bags", "all"];
+const KATEGORI = ["jackets", "t-shirt", "sweatshirts", "pants", "hats", "bags", "accessories", "all"];
 
 // UKURAN per kategori
 const UKURAN = {
