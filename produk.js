@@ -2,8 +2,8 @@ const NOMOR_WA = "6282156737649";
 
 // [nama, harga, foto, kategori]
 const PRODUK = [
-  ["Miltia", 250000, "21.WEBP", "t-shirt", "22.WEBP"],
-  ["Miltia", 250000, "21.WEBP", "t-shirt", "22.WEBP"],
+  ["Miltia", 250000, "21.WEBP", "t-shirts", "22.WEBP"],
+  ["Miltia", 250000, "21.WEBP", "t-shirts", "22.WEBP"],
   ["Hoodie Metal", 299000, "", "sweatshirts"],
   ["Jaket Bomber", 359000, "", "jackets"],
   ["Cargo Pants", 269000, "", "pants"],
