@@ -37,7 +37,20 @@
 </footer>
   <script src="produk.js"></script>
   <script src="script.js"></script>
-  <div id="zoom"></div>
+  <div id="zoom" style="position:fixed;inset:0;z-index:99;display:none;background:#000e center/92% auto no-repeat">
+  <button type="button" class="tombol" style="position:absolute;top:16px;left:16px;border:0">← Kembali</button>
+</div>
+<script>
+const zoom = document.getElementById("zoom");
+document.addEventListener("click", e => {
+  const g = e.target.closest(".gambar");
+  if (g && g.style.backgroundImage) {
+    zoom.style.backgroundImage = g.style.backgroundImage;
+    zoom.style.display = "block";
+  }
+});
+zoom.onclick = () => zoom.style.display = "none";
+</script>
 <script>
 const zoom = document.getElementById("zoom");
 document.addEventListener("click", e => {
