@@ -1,10 +1,10 @@
-const KATEGORI = ["jaket", "kaos", "hoodie", "celana", "topi", "tas", "semua"];
+const KATEGORI = ["jackets", "t-shirt", "sweatshirts", "pants", "hats", "bags", "all"];
 
 // UKURAN per kategori
 const UKURAN = {
-  celana: ["28", "30", "32", "34"],
-  topi: ["All Size"],
-  tas: ["All Size"]
+  pats: ["28", "30", "32", "34"],
+  hats: ["All Size"],
+  bags: ["All Size"]
 };
 const UKURAN_BAJU = ["S", "M", "L", "XL", "XXL"];
 
