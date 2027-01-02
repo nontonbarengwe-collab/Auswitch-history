@@ -51,16 +51,5 @@ document.addEventListener("click", e => {
 });
 zoom.onclick = () => zoom.style.display = "none";
 </script>
-<script>
-const zoom = document.getElementById("zoom");
-document.addEventListener("click", e => {
-  const g = e.target.closest(".gambar");
-  if (g && g.style.backgroundImage) {
-    zoom.style.backgroundImage = g.style.backgroundImage;
-    zoom.style.display = "block";
-  }
-  });
-    zoom.onclick = () => zoom.style.display = "none";
-</script>
 </body>
 </html>
